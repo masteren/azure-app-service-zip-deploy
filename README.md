@@ -1,5 +1,7 @@
 # Azure App Service 静的サイト ZIP デプロイ
 
+**日本語** | [English](README.en.md) | [中文](README.zh-CN.md)
+
 HAL東京の授業で、HTML/CSS の静的Webサイトを Azure App Service に ZIP デプロイした記録です。
 あわせて、授業中にクラスで発生した Azure for Students のリージョン制限エラーの原因と対処法もまとめています。
 
