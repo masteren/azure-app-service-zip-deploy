@@ -14,6 +14,7 @@ HAL 东京课上把 HTML/CSS 静态网站用 ZIP 部署到 Azure App Service（W
 用 CLI：
 
 ```powershell
+az login
 az webapp deploy --resource-group <资源组> --name <应用名> --src-path site.zip --type zip
 ```
 

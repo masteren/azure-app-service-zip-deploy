@@ -14,6 +14,7 @@ HAL東京の授業で、HTML/CSS の静的サイトを Azure App Service（Windo
 CLI の場合：
 
 ```powershell
+az login
 az webapp deploy --resource-group <RG> --name <アプリ名> --src-path site.zip --type zip
 ```
 

@@ -14,6 +14,7 @@ A class record (HAL Tokyo) of deploying a static HTML/CSS site to Azure App Serv
 With the CLI:
 
 ```powershell
+az login
 az webapp deploy --resource-group <RG> --name <app name> --src-path site.zip --type zip
 ```
 
